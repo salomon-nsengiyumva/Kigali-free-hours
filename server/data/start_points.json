@@ -1,0 +1,7 @@
+[
+  {"id":"kcc","name":"Kigali Convention Centre","lat":-1.9536,"lng":30.0928,"type":"venue","verified":false},
+  {"id":"bk-arena","name":"BK Arena","lat":-1.9546,"lng":30.1050,"type":"venue","verified":false},
+  {"id":"marriott","name":"Kigali Marriott Hotel","lat":-1.9500,"lng":30.0615,"type":"hotel","verified":false},
+  {"id":"radisson","name":"Radisson Blu Hotel & Convention Centre","lat":-1.9541,"lng":30.0925,"type":"hotel","verified":false},
+  {"id":"airport","name":"Kigali International Airport","lat":-1.9686,"lng":30.1395,"type":"airport","verified":false}
+]
