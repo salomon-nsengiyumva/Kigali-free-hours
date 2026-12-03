@@ -1,49 +1,49 @@
 import { travelMinutes } from './geo.js';
 import { dayKey, isOpenFor, toMin } from './time.js';
+import { MAX_STOPS, MIN_STOP, SAFETY_BUFFER, busyBlocks, scheduleStop } from './agenda.js';
 
-export const BUDGET_RANK = { free: 0, low: 1, medium: 2, high: 3 };
+export { MAX_STOPS, MIN_STOP, SAFETY_BUFFER };
 export const INTEREST_CATEGORY = {
-  culture: 'culture',
-  art: 'art',
-  food: 'food',
-  market: 'market',
-  nature: 'nature',
-  nightlife: 'nightlife',
+  culture: 'culture', art: 'art', food: 'food', market: 'market', nature: 'nature', nightlife: 'nightlife',
 };
-export const SAFETY_BUFFER = 15;
-export const MIN_STOP = 30;
-export const MAX_STOPS = 5;
 
-// Filter (SRS 6.1): active, within budget, open long enough inside the window, and reachable
-// (start -> place -> visit_min -> end must fit inside the window minus the safety buffer).
+// Filter (SRS 6.1): active, not excluded, affordable (its minimum spend fits the budget), open long enough,
+// outside fixed obligations, and reachable with time to get back.
 export function filterPlaces(places, req, start, end) {
   const day = dayKey(req.date);
   const winStart = toMin(req.start_time);
   const winEnd = toMin(req.end_time);
-  const maxBudget = BUDGET_RANK[req.budget];
+  const blocks = busyBlocks(req);
+  const excluded = new Set(req.exclude ?? []);
 
   return places.filter((p) => {
-    if (!p.active) return false;
-    if (BUDGET_RANK[p.budget_level] > maxBudget) return false;
-    const arrive = winStart + travelMinutes(start, p);
+    if (!p.active || excluded.has(p.id)) return false;
+    if (p.spend_min_rwf > req.budget_rwf) return false;
     const visit = Math.max(p.visit_min, MIN_STOP);
-    if (!isOpenFor(p, day, arrive, visit)) return false;
-    const back = arrive + visit + travelMinutes(p, end);
-    return back <= winEnd - SAFETY_BUFFER;
+    const s = scheduleStop({ cur: winStart, pos: start, place: p, visit, start, blocks });
+    if (!s || !isOpenFor(p, day, s.arrive, visit)) return false;
+    return s.leave + travelMinutes(p, end) <= winEnd - SAFETY_BUFFER;
   });
 }
 
-// Score (SRS 6.1): interest match first, then nearer to start. Higher is better.
-export function scorePlaces(places, req, start) {
+const DIET_TAG = { vegetarian: 'vegetarian-friendly', halal: 'halal' };
+
+// Score (SRS 6.1): interests first, then agenda fit (who, food), rain, then distance. Higher is better.
+export function scorePlaces(places, req, start, ctx = {}) {
   const wanted = new Set(req.interests.map((i) => INTEREST_CATEGORY[i]));
+  const who = req.who ?? 'solo';
+  const food = req.food ?? 'none';
   return places
-    .map((p) => ({
-      place: p,
-      score: (wanted.has(p.category) ? 1000 : 0) - travelMinutes(start, p),
-    }))
+    .map((p) => {
+      let score = (wanted.has(p.category) ? 1000 : 0) - travelMinutes(start, p);
+      score += p.suits?.includes(who) ? 50 : -300;
+      if (p.category === 'food' && food !== 'none') score += p.tags?.includes(DIET_TAG[food]) ? 200 : -150;
+      if (ctx.rainLikely && !p.indoor) score -= 500;
+      return { place: p, score };
+    })
     .sort((a, b) => b.score - a.score);
 }
 
-export function topCandidates(places, req, start, n = 15) {
-  return scorePlaces(places, req, start).slice(0, n).map((s) => s.place);
+export function topCandidates(places, req, start, n = 15, ctx = {}) {
+  return scorePlaces(places, req, start, ctx).slice(0, n).map((s) => s.place);
 }

@@ -4,7 +4,8 @@ import { createApp } from '../src/app.js';
 import { openDb } from '../src/db.js';
 import { places, kcc, airport, req } from './fixtures.js';
 
-const mk = () => createApp({ places, startPoints: [kcc, airport], db: openDb(':memory:') });
+const noWeather = async () => ({ rain_probability: null, rain_likely: null });
+const mk = (o = {}) => createApp({ places, startPoints: [kcc, airport], db: openDb(':memory:'), weather: noWeather, ...o });
 
 describe('API', () => {
   it('health', async () => expect((await request(mk()).get('/api/health')).body.ok).toBe(true));

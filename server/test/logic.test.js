@@ -18,7 +18,7 @@ describe('opening hours', () => {
   it('sunday', () => expect(dayKey('2026-12-13')).toBe('sun'));
   it('fits inside hours', () => expect(isOpenFor(places[0], 'mon', 600, 60)).toBe(true));
   it('rejects overrun', () => expect(isOpenFor(places[0], 'mon', 17 * 60 + 30, 60)).toBe(false));
-  it('null day is closed', () => expect(isOpenFor(places[1], 'sun', 600, 60)).toBe(false));
+  it('null day is closed', () => expect(isOpenFor(places.find((p) => p.id === 'culture-sun-closed'), 'sun', 600, 60)).toBe(false));
 });
 
 describe('filter', () => {

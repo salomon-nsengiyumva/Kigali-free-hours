@@ -10,17 +10,21 @@ const SCHEMA_TEXT =
   '{"title": string, "stops": [{"place_id": string, "visit_minutes": int, "reason": string}], "summary": string}';
 
 // User message (SRS 6.3): only fixed choices and dataset text, never free text from the visitor.
-export function buildUserMessage({ candidates, req, start, end, error }) {
+export function buildUserMessage({ candidates, req, start, end, weather, error }) {
   const list = candidates.map((p) => ({
     id: p.id, name: p.name, category: p.category,
     visit_min: p.visit_min, visit_max: p.visit_max, price_rwf: p.price_rwf,
-    hours_today: p.opening_hours, travel_min_from_start: travelMinutes(start, p),
+    hours: p.opening_hours, spend_rwf: [p.spend_min_rwf, p.spend_max_rwf], indoor: p.indoor,
+    suits: p.suits, tags: p.tags, travel_min_from_start: travelMinutes(start, p),
   }));
   return [
     `Window: ${req.date} ${req.start_time}-${req.end_time}`,
     `Start: ${start.name ?? 'your location'}  End: ${end.name}`,
-    `Budget: ${req.budget}  Interests: ${req.interests.join(', ')}`,
-    'Plan 2-5 stops in visiting order. Each stop needs at least 30 minutes. Be back at the end point at least 15 minutes before the window ends.',
+    `Total budget for spending at places: ${req.budget_rwf} RWF (the sum of each stop's minimum spend must not exceed it).`,
+    `Interests: ${req.interests.join(', ')}. Travelling: ${req.who ?? 'solo'}. Pace: ${req.pace ?? 'balanced'}. Food needs: ${req.food ?? 'none'}.`,
+    req.busy?.length ? `Fixed obligations (do not plan over these): ${req.busy.map((b) => `${b.start_time}-${b.end_time}`).join(', ')}. After one, assume the visitor restarts from the start point.` : '',
+    weather?.rain_likely ? `Rain is likely (${weather.rain_probability}%). Prefer indoor places.` : '',
+    `Plan 2-${({ relaxed: 3, balanced: 4, active: 5 })[req.pace ?? 'balanced']} stops in visiting order. Each stop needs at least 30 minutes. Be back at the end point at least 15 minutes before the window ends.`,
     `Output schema: ${SCHEMA_TEXT}`,
     `Candidates: ${JSON.stringify(list)}`,
     error ? `Your previous plan was rejected: ${error}. Fix it and return corrected JSON only.` : '',

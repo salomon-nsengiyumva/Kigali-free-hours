@@ -1,0 +1,8 @@
+@import 'leaflet/dist/leaflet.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-white text-ink font-sans; }
+.kfh-pin { background: #0B5E85; color: #fff; border: 2px solid #fff; border-radius: 9999px; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.4); }
+.kfh-pin-end { background: #20603D; }

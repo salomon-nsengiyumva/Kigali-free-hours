@@ -20,6 +20,13 @@ describe('places.json', () => {
   it('unverified places stay inactive', () => {
     for (const p of places) if (!p.verified_at) expect(p.active).toBe(false);
   });
+  it('spend ranges cover the entry price and are marked unverified until checked', () => {
+    for (const p of places) {
+      expect(p.spend_min_rwf).toBeGreaterThanOrEqual(p.price_rwf);
+      expect(p.spend_max_rwf).toBeGreaterThanOrEqual(p.spend_min_rwf);
+      if (!p.verified_at) expect(p.spend_verified).toBe(false);
+    }
+  });
   it('budget level matches price', () => {
     const lvl = (n) => (n === 0 ? 'free' : n < 10000 ? 'low' : n <= 30000 ? 'medium' : 'high');
     for (const p of places) expect(p.budget_level).toBe(lvl(p.price_rwf));
