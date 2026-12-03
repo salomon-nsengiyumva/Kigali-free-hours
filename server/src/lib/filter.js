@@ -4,7 +4,7 @@ import { MAX_STOPS, MIN_STOP, SAFETY_BUFFER, busyBlocks, scheduleStop } from './
 
 export { MAX_STOPS, MIN_STOP, SAFETY_BUFFER };
 export const INTEREST_CATEGORY = {
-  culture: 'culture', art: 'art', food: 'food', market: 'market', nature: 'nature', nightlife: 'nightlife',
+  culture: 'culture', art: 'art', food: 'food', market: 'market', nature: 'nature', nightlife: 'nightlife', entertainment: 'entertainment',
 };
 
 // Filter (SRS 6.1): active, not excluded, affordable (its minimum spend fits the budget), open long enough,

@@ -1,114 +1,51 @@
-// All UI text lives here so French and Kinyarwanda can be added later (NFR-11).
-export const t = {
-  appName: 'Kigali Free Hours',
-  heroTitle: 'Your free hours in Kigali, planned.',
-  pitch: 'Tell us when you are free and what you enjoy. Get a realistic mini-itinerary that gets you back on time.',
-  heroBadges: [
-    { icon: 'clock', text: 'Back on time, every time' },
-    { icon: 'pin', text: 'Hand-picked local places' },
-    { icon: 'signal', text: 'Light enough for 3G' },
-  ],
-  stepWhen: 'When are you free?',
-  stepWhere: 'Where are you?',
-  stepBudget: 'What is your budget?',
-  stepInterests: 'What do you enjoy?',
-  stops: 'stops',
-  yourPlan: 'Your plan',
-  mapTitle: 'Your route',
-  date: 'Date',
-  from: 'Free from',
-  until: 'Free until',
-  startPoint: 'Start point',
-  endPoint: 'End point',
-  useLocation: 'Use my location',
-  myLocation: 'My location',
-  locating: 'Finding you…',
-  locationDenied: 'Could not get your location. Please pick a start point from the list.',
-  budget: 'Budget',
-  budgetAmount: 'How much would you like to spend in total?',
-  budgetHelp: 'This is for spending at the places (entry, food, small purchases). Moto and taxi fares are shown separately.',
-  currency: 'Currency',
-  errBudget: 'Enter a budget between 0 and 1,000,000 RWF.',
-  fineTune: 'Fine-tune your plan (optional)',
-  who: 'Who is going?',
-  pace: 'Pace',
-  foodNeeds: 'Food needs',
-  halalNote: 'Halal and vegetarian details are not verified for every place yet. Please check the menu.',
-  fixed: 'Fixed times (meetings or calls)',
-  addFixed: 'Add a fixed time',
-  removeFixed: 'Remove',
-  fixedFrom: 'From',
-  fixedTo: 'To',
-  errFixed: 'Each fixed time must end after it starts and sit inside your free window.',
-  spendTitle: 'Estimated spending',
-  spendOfBudget: 'of your budget',
-  spendFits: 'Fits your budget',
-  spendLeft: 'about {x} left even at the top of the range',
-  spendOver: 'At the top of the range you could spend about {x} over',
-  rides: 'Rides',
-  ridesLine: 'About {moto} by moto (taxi roughly {taxi}) for all legs including the way back.',
-  estimates: 'Spend and fares are rough estimates, not live prices. Check the price before you pay.',
-  typicalSpend: 'Typical spend',
-  estimateTag: 'estimate',
-  rideFromPrev: 'Ride here',
-  moto: 'Moto',
-  taxi: 'Taxi',
-  orderRide: 'Order a ride with Yego',
-  swapStop: 'Swap this stop',
-  swapping: 'Finding another place…',
-  noAlternative: 'No other place fits here. Try regenerating the plan.',
-  regenerate: 'Regenerate',
-  regenerating: 'Regenerating…',
-  addCalendar: 'Add to calendar',
-  savedOffline: 'Saved on this device. You can open it without internet.',
-  savedPlans: 'Your saved plans',
-  rainLikely: 'Rain is likely ({p}%). We favoured indoor places.',
-  rainDry: 'The forecast looks dry ({p}% chance of rain).',
-  whoOptions: [{ id: 'solo', label: 'Just me' }, { id: 'colleagues', label: 'With colleagues' }, { id: 'family', label: 'With family' }],
-  paceOptions: [{ id: 'relaxed', label: 'Relaxed', hint: '2-3 stops' }, { id: 'balanced', label: 'Balanced', hint: 'up to 4' }, { id: 'active', label: 'Active', hint: 'up to 5' }],
-  foodOptions: [{ id: 'none', label: 'No preference' }, { id: 'vegetarian', label: 'Vegetarian' }, { id: 'halal', label: 'Halal' }],
-  interests: 'Interests (choose 1 to 4)',
-  planButton: 'Plan my free hours',
-  loadingTitle: 'Planning your time in Kigali…',
-  loadingLines: ['Checking what is open…', 'Counting the minutes on the road…', 'Making sure you are back on time…'],
-  quickPlan: 'Quick plan',
-  aiPlan: 'AI plan',
-  quickPlanNote: 'Built from places that are open and reachable inside your window.',
-  backBy: 'Back by',
-  spend: 'Spend',
-  share: 'Share plan',
-  copied: 'Link copied',
-  newPlan: 'Make a new plan',
-  makeMyOwn: 'Make my own plan',
-  openMaps: 'Open in Google Maps',
-  respectful: 'Respectful visit: this is a memorial. Dress modestly, speak quietly and follow the guidance on site.',
-  tip: 'Tip',
-  saySo: 'Say it in Kinyarwanda',
-  travel: 'travel',
-  min: 'min',
-  free: 'Free',
-  nothingFits: 'Nothing fits',
-  errGeneric: 'Something went wrong. Please try again.',
-  errWindow: 'Choose a window between 30 minutes and 6 hours, ending after it starts.',
-  errInterests: 'Choose at least one interest.',
-  errNetwork: 'Could not reach the server. Check your connection and try again.',
-  notFound: 'We could not find that plan.',
-  usdHint: 'USD amounts are approximate.',
-};
+// All UI text lives in i18n/<language>.js. `t` always holds the current language: components read t.* while
+// rendering, and App re-renders after setLang(), so no component needs to know about languages.
+import en from './i18n/en.js';
+import fr from './i18n/fr.js';
+import rw from './i18n/rw.js';
 
+export const LANGS = [
+  { code: 'en', label: 'English' },
+  { code: 'fr', label: 'Français' },
+  { code: 'rw', label: 'Kinyarwanda' },
+];
+const dicts = { en, fr, rw };
+
+export const t = { ...en };
 export const budgetPresets = [
-  { rwf: 0, label: 'Free only' },
+  { rwf: 0, label: en.freeOnly },
   { rwf: 10000, label: '10,000' },
   { rwf: 25000, label: '25,000' },
   { rwf: 50000, label: '50,000' },
   { rwf: 100000, label: '100,000' },
 ];
+export const interestOptions = ['culture', 'art', 'food', 'market', 'nature', 'nightlife', 'entertainment']
+  .map((id) => ({ id, label: en.categories[id] }));
 
-export const interestOptions = [
-  { id: 'culture', label: 'Culture & history' },
-  { id: 'art', label: 'Art & crafts' },
-  { id: 'food', label: 'Food & coffee' },
-  { id: 'market', label: 'Markets & shopping' },
-  { id: 'nature', label: 'Nature & views' },
-  { id: 'nightlife', label: 'Nightlife' },
-];
+let current = 'en';
+export const getLang = () => current;
+
+export function setLang(code) {
+  const d = dicts[code] ?? en;
+  current = dicts[code] ? code : 'en';
+  for (const k of Object.keys(en)) t[k] = d[k] ?? en[k]; // missing keys fall back to English
+  budgetPresets[0].label = t.freeOnly;
+  for (const o of interestOptions) o.label = t.categories[o.id] ?? o.id;
+}
+
+// First visit: use the browser language when we have it. Otherwise English.
+export function detectLang(navLang = typeof navigator !== 'undefined' ? navigator.language : 'en') {
+  const l = String(navLang || 'en').toLowerCase();
+  if (l.startsWith('fr')) return 'fr';
+  if (l.startsWith('rw') || l.startsWith('kin')) return 'rw';
+  return 'en';
+}
+
+// Language for pages outside the main app (vote page): saved choice, else browser language.
+export function initLang() {
+  let saved = null;
+  try { saved = localStorage.getItem('kfh-lang'); } catch { /* storage blocked */ }
+  const code = LANGS.some((l) => l.code === saved) ? saved : detectLang();
+  setLang(code);
+  return code;
+}

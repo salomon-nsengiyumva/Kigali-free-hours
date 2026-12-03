@@ -14,7 +14,7 @@ describe('places.json', () => {
   it('ids are unique', () => expect(new Set(places.map((p) => p.id)).size).toBe(places.length));
   it('has 30+ places and 4+ per category', () => {
     expect(places.length).toBeGreaterThanOrEqual(30);
-    for (const c of ['culture', 'art', 'food', 'market', 'nature', 'nightlife'])
+    for (const c of ['culture', 'art', 'food', 'market', 'nature', 'nightlife', 'entertainment'])
       expect(places.filter((p) => p.category === c).length).toBeGreaterThanOrEqual(4);
   });
   it('unverified places stay inactive', () => {

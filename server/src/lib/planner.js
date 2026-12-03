@@ -52,6 +52,35 @@ export function swapStop({ places, req, start, end, stops, index, weather = null
   return null;
 }
 
+// Visitor edits: remove, move or add one stop. The whole plan is re-validated, so times, spend and the
+// return buffer are recomputed and an edit that would break the plan is refused with a plain message.
+export function editPlan({ places, req, start, end, stops, edit }) {
+  const name = (id) => places.find((p) => p.id === id)?.name ?? id;
+  const list = stops.map((s) => ({ place_id: s.place_id, visit_minutes: s.visit_minutes, reason: s.reason }));
+  const i = list.findIndex((s) => s.place_id === edit.place_id);
+  if (edit.action === 'remove') {
+    if (i < 0) return { error: 'That place is not in this plan.' };
+    if (list.length === 1) return { error: 'A plan needs at least one stop. Swap it instead.' };
+    list.splice(i, 1);
+  } else if (edit.action === 'move') {
+    const j = edit.direction === 'up' ? i - 1 : i + 1;
+    if (i < 0 || j < 0 || j >= list.length) return { error: 'That stop cannot move any further.' };
+    [list[i], list[j]] = [list[j], list[i]];
+  } else {
+    const p = places.find((x) => x.id === edit.place_id && x.active);
+    if (!p) return { error: 'That place is not available.' };
+    if (i >= 0) return { error: 'That place is already in your plan.' };
+    list.push({ place_id: p.id, visit_minutes: visitFor(p, req.pace), reason: p.description });
+  }
+  const v = validatePlan({ stops: list }, { ...req, exclude: [] }, start, end, places);
+  if (!v.ok) {
+    const text = v.errors.map((e) => e.replace(/^([a-z0-9-]+):/, (_, id) => `${name(id)}:`)).join('; ');
+    const who = edit.action === 'add' ? name(edit.place_id) : 'That change';
+    return { error: `${who} does not fit your day: ${text}.` };
+  }
+  return { plan: { stops: list }, ...v };
+}
+
 export function windowMinutes(req) {
   return toMin(req.end_time) - toMin(req.start_time);
 }

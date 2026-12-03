@@ -22,6 +22,8 @@ export function buildUserMessage({ candidates, req, start, end, weather, error }
     `Start: ${start.name ?? 'your location'}  End: ${end.name}`,
     `Total budget for spending at places: ${req.budget_rwf} RWF (the sum of each stop's minimum spend must not exceed it).`,
     `Interests: ${req.interests.join(', ')}. Travelling: ${req.who ?? 'solo'}. Pace: ${req.pace ?? 'balanced'}. Food needs: ${req.food ?? 'none'}.`,
+    req.people > 1 ? `Group size: ${req.people} people.` : '',
+    req.lang && req.lang !== 'en' ? `Write the title, summary and every reason in ${({ fr: 'French', rw: 'Kinyarwanda' })[req.lang]}. Keep place_id values unchanged.` : '',
     req.busy?.length ? `Fixed obligations (do not plan over these): ${req.busy.map((b) => `${b.start_time}-${b.end_time}`).join(', ')}. After one, assume the visitor restarts from the start point.` : '',
     weather?.rain_likely ? `Rain is likely (${weather.rain_probability}%). Prefer indoor places.` : '',
     `Plan 2-${({ relaxed: 3, balanced: 4, active: 5 })[req.pace ?? 'balanced']} stops in visiting order. Each stop needs at least 30 minutes. Be back at the end point at least 15 minutes before the window ends.`,

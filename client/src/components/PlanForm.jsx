@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import Chip from './Chip.jsx';
 import Icon from './Icon.jsx';
-import { t, budgetPresets, interestOptions } from '../strings.js';
-import { timeOptions, defaultWindow, today, windowError, themeFor, toRwf, toMin, formatRwf, usdHint } from '../lib.js';
+import { t, budgetPresets, interestOptions, getLang } from '../strings.js';
+import { timeOptions, defaultWindow, today, windowError, themeFor, toRwf, toMin, fromMin, formatRwf, usdHint } from '../lib.js';
 
 const TIMES = timeOptions();
 const MY_LOCATION = '__my_location__';
@@ -49,6 +49,10 @@ export default function PlanForm({ startPoints, onSubmit, busy, error }) {
   const [who, setWho] = useState('solo');
   const [pace, setPace] = useState('balanced');
   const [food, setFood] = useState('none');
+  const [people, setPeople] = useState('1');
+  const [layover, setLayover] = useState(false);
+  const [flight, setFlight] = useState('18:00');
+  const [bufferMin, setBufferMin] = useState('180');
   const [busyBlocks, setBusyBlocks] = useState([]);
   const [localError, setLocalError] = useState('');
 
@@ -73,18 +77,29 @@ export default function PlanForm({ startPoints, onSubmit, busy, error }) {
   const setBusy = (i, k, v) => setBusyBlocks((b) => b.map((x, j) => (j === i ? { ...x, [k]: v } : x)));
 
   const rwf = toRwf(amount, currency);
+  // Layover: the free window ends at (flight time - check-in buffer), at most 6 hours after you start.
+  const layoverEnd = fromMin(Math.min(toMin(flight) - Number(bufferMin), toMin(start) + 360));
+  const hasAirport = startPoints.some((s) => s.id === 'airport');
+  function toggleLayover(on) {
+    setLayover(on);
+    if (on && hasAirport) { setEndPoint('airport'); setStartPoint((cur) => (cur === 'kcc' ? 'airport' : cur)); }
+  }
 
   function submit(e) {
     e.preventDefault();
-    if (windowError(start, end)) return setLocalError(t.errWindow);
+    const endTime = layover ? layoverEnd : end;
+    if (layover && (!hasAirport || toMin(layoverEnd) - toMin(start) < 30)) return setLocalError(t.errLayover);
+    if (windowError(start, endTime)) return setLocalError(t.errWindow);
     if (rwf === null) return setLocalError(t.errBudget);
     if (!interests.length) return setLocalError(t.errInterests);
     for (const b of busyBlocks) {
-      if (toMin(b.end_time) <= toMin(b.start_time) || toMin(b.start_time) < toMin(start) || toMin(b.end_time) > toMin(end))
+      if (toMin(b.end_time) <= toMin(b.start_time) || toMin(b.start_time) < toMin(start) || toMin(b.end_time) > toMin(endTime))
         return setLocalError(t.errFixed);
     }
     setLocalError('');
-    const body = { date, start_time: start, end_time: end, end_point: endPoint, budget_rwf: rwf, interests, who, pace, food, busy: busyBlocks };
+    const body = { date, start_time: start, end_time: endTime, end_point: layover ? 'airport' : endPoint, budget_rwf: rwf, interests, who, pace, food, busy: busyBlocks,
+      people: Math.min(20, Math.max(1, parseInt(people, 10) || 1)), lang: getLang() };
+    if (layover) body.layover = { flight_time: flight, buffer_min: Number(bufferMin) };
     if (startPoint === MY_LOCATION && coords) body.start_coords = coords;
     else body.start_point = startPoint === MY_LOCATION ? 'kcc' : startPoint;
     onSubmit(body);
@@ -96,6 +111,26 @@ export default function PlanForm({ startPoints, onSubmit, busy, error }) {
 
   return (
     <form onSubmit={submit} className="space-y-7 rounded-3xl bg-white p-5 shadow-xl ring-1 ring-ink/10 sm:p-8" noValidate>
+      <section className="rounded-2xl bg-sun-soft p-4 ring-1 ring-sun">
+        <label className="flex min-h-[44px] cursor-pointer items-center gap-3 font-bold text-ink">
+          <input type="checkbox" className="h-5 w-5 accent-leaf" checked={layover} onChange={(e) => toggleLayover(e.target.checked)} />
+          <Icon name="route" className="h-5 w-5 text-leaf" /> {t.layoverToggle}
+        </label>
+        {layover && (
+          <div className="mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <label className={label}>{t.flightTime}
+              <select className={field} value={flight} onChange={(e) => setFlight(e.target.value)}>{TIMES.map((x) => <option key={x}>{x}</option>)}</select>
+            </label>
+            <label className={label}>{t.flightBuffer}
+              <select className={field} value={bufferMin} onChange={(e) => setBufferMin(e.target.value)}>
+                {t.flightBufferOptions.map((o) => <option key={o.id} value={o.id}>{o.label}</option>)}
+              </select>
+            </label>
+            <p className="text-sm text-mute sm:col-span-2">{t.layoverHelp} ({t.until} {layoverEnd})</p>
+          </div>
+        )}
+      </section>
+
       <Step n="1" title={t.stepWhen}>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
           <label className={label}>{t.date}
@@ -106,11 +141,13 @@ export default function PlanForm({ startPoints, onSubmit, busy, error }) {
               {TIMES.map((x) => <option key={x}>{x}</option>)}
             </select>
           </label>
-          <label className={label}>{t.until}
-            <select className={field} value={end} onChange={(e) => setEnd(e.target.value)}>
-              {TIMES.map((x) => <option key={x}>{x}</option>)}
-            </select>
-          </label>
+          {!layover && (
+            <label className={label}>{t.until}
+              <select className={field} value={end} onChange={(e) => setEnd(e.target.value)}>
+                {TIMES.map((x) => <option key={x}>{x}</option>)}
+              </select>
+            </label>
+          )}
         </div>
       </Step>
 
@@ -179,6 +216,9 @@ export default function PlanForm({ startPoints, onSubmit, busy, error }) {
         <summary className="min-h-[44px] cursor-pointer text-lg font-bold text-ink">{t.fineTune}</summary>
         <div className="mt-4 space-y-5">
           <ChipRow legend={t.who} options={t.whoOptions} value={who} onChange={setWho} />
+          <label className={label + ' max-w-[10rem]'}>{t.people}
+            <input type="number" min="1" max="20" inputMode="numeric" className={field} value={people} onChange={(e) => setPeople(e.target.value)} />
+          </label>
           <ChipRow legend={t.pace} options={t.paceOptions} value={pace} onChange={setPace} />
           <div>
             <ChipRow legend={t.foodNeeds} options={t.foodOptions} value={food} onChange={setFood} />

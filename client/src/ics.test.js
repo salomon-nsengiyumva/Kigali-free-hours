@@ -58,3 +58,18 @@ describe('budget helpers', () => {
   });
   it('fills templates', () => expect(fill('about {x} left', { x: '3,000 RWF' })).toBe('about 3,000 RWF left'));
 });
+
+import { buildEventIcs } from './ics.js';
+describe('event calendar file', () => {
+  const ev = { id: 'ev-1', title: 'Jazz, live', venue: 'Serena', date: '2026-12-11', start_time: '19:00', end_time: '22:00', description: 'Live jazz', url: 'https://example.com' };
+  it('converts Kigali time to UTC and escapes text', () => {
+    const out = buildEventIcs(ev, new Date(Date.UTC(2026, 11, 1, 10, 0)));
+    expect(out).toContain('DTSTART:20261211T170000Z');
+    expect(out).toContain('DTEND:20261211T200000Z');
+    expect(out).toContain('SUMMARY:Jazz\\, live');
+    expect(out.split('\r\n').every((l) => new TextEncoder().encode(l).length <= 75)).toBe(true);
+  });
+  it('assumes two hours when there is no end time', () => {
+    expect(buildEventIcs({ ...ev, end_time: null }, new Date())).toContain('DTEND:20261211T190000Z');
+  });
+});

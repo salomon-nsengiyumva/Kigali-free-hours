@@ -64,7 +64,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "campaign-against-genocide-museum",
@@ -125,7 +129,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "presidential-palace-museum",
@@ -189,7 +197,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "kandt-house-museum",
@@ -256,7 +268,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "nyamirambo-womens-center",
@@ -324,7 +340,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "kigali-public-library",
@@ -391,7 +411,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "hotel-des-mille-collines",
@@ -458,7 +482,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "gaddafi-mosque",
@@ -526,7 +554,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "inema-arts-center",
@@ -594,7 +626,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "niyo-art-gallery",
@@ -661,7 +697,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "ivuka-arts-kigali",
@@ -729,7 +769,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "rwanda-art-museum",
@@ -797,7 +841,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "kimironko-market",
@@ -865,7 +913,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "caplaki-craft-village",
@@ -933,7 +985,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "kigali-city-market",
@@ -1000,7 +1056,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "kigali-heights",
@@ -1067,7 +1127,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "kigali-city-tower",
@@ -1133,7 +1197,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "nyandungu-eco-park",
@@ -1201,7 +1269,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "mount-kigali",
@@ -1268,7 +1340,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "mount-jali",
@@ -1335,7 +1411,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "umusambi-village",
@@ -1403,7 +1483,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "rebero-hill",
@@ -1469,7 +1553,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "question-coffee-gishushu",
@@ -1537,7 +1625,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "heaven-restaurant",
@@ -1605,7 +1697,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "bourbon-coffee-kcc",
@@ -1672,7 +1768,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "biryogo-food-street",
@@ -1739,7 +1839,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "repub-lounge",
@@ -1805,7 +1909,11 @@
     "suits": [
       "solo",
       "colleagues"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "chez-lando",
@@ -1872,7 +1980,11 @@
     "suits": [
       "solo",
       "colleagues"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "serena-hotel-lounge",
@@ -1938,7 +2050,11 @@
     "suits": [
       "solo",
       "colleagues"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "car-free-zone-evening",
@@ -2005,7 +2121,11 @@
     "suits": [
       "solo",
       "colleagues"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "kcc-dome-plaza",
@@ -2073,7 +2193,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "camp-kigali-memorial",
@@ -2140,7 +2264,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "khana-khazana",
@@ -2208,7 +2336,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "meze-fresh",
@@ -2276,7 +2408,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "brachetto",
@@ -2343,7 +2479,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "poivre-noir",
@@ -2410,7 +2550,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "bourbon-coffee-heights",
@@ -2477,7 +2621,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "inzora-rooftop-cafe",
@@ -2545,7 +2693,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "nyabugogo-market",
@@ -2612,7 +2764,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "remera-market",
@@ -2679,7 +2835,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "nyamirambo-market",
@@ -2746,7 +2906,11 @@
       "solo",
       "colleagues",
       "family"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "kigali-golf-course",
@@ -2813,7 +2977,11 @@
     "suits": [
       "solo",
       "colleagues"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "papyrus-club",
@@ -2880,7 +3048,11 @@
     "suits": [
       "solo",
       "colleagues"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "marriott-lounge",
@@ -2946,7 +3118,11 @@
     "suits": [
       "solo",
       "colleagues"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   },
   {
     "id": "radisson-lounge",
@@ -3012,6 +3188,442 @@
     "suits": [
       "solo",
       "colleagues"
-    ]
+    ],
+    "google_maps_url": null,
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
+  },
+  {
+    "id": "century-cinema",
+    "name": "Century Cinema (Kigali City Tower)",
+    "category": "entertainment",
+    "tags": [
+      "cinema",
+      "rainy-day",
+      "indoor"
+    ],
+    "description": "Modern cinema in the city centre. A good indoor choice on a rainy afternoon.",
+    "neighborhood": "Nyarugenge",
+    "lat": -1.946,
+    "lng": 30.061,
+    "visit_min": 120,
+    "visit_max": 180,
+    "price_rwf": 5000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "10:00",
+        "22:00"
+      ],
+      "tue": [
+        "10:00",
+        "22:00"
+      ],
+      "wed": [
+        "10:00",
+        "22:00"
+      ],
+      "thu": [
+        "10:00",
+        "22:00"
+      ],
+      "fri": [
+        "10:00",
+        "22:00"
+      ],
+      "sat": [
+        "10:00",
+        "22:00"
+      ],
+      "sun": [
+        "10:00",
+        "22:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Check show times first. Films are usually in English or French.",
+    "phrase_rw": "Murakoze cyane",
+    "phrase_en": "Thank you very much",
+    "image_url": null,
+    "google_maps_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Century+Cinema+%28Kigali+City+Tower%29+Kigali+opening+hours+price",
+    "spend_min_rwf": 5000,
+    "spend_max_rwf": 15000,
+    "spend_note": "Ticket price varies by film and day. Snacks and drinks are extra.",
+    "spend_verified": false,
+    "indoor": true,
+    "suits": [
+      "solo",
+      "colleagues",
+      "family"
+    ],
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
+  },
+  {
+    "id": "kigali-bowling-centre",
+    "name": "Kigali Bowling Centre",
+    "category": "entertainment",
+    "tags": [
+      "bowling",
+      "games",
+      "group"
+    ],
+    "description": "Bowling and games for groups and families. Location needs checking.",
+    "neighborhood": "Kimihurura",
+    "lat": -1.9525,
+    "lng": 30.096,
+    "visit_min": 60,
+    "visit_max": 120,
+    "price_rwf": 4000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "12:00",
+        "23:00"
+      ],
+      "tue": [
+        "12:00",
+        "23:00"
+      ],
+      "wed": [
+        "12:00",
+        "23:00"
+      ],
+      "thu": [
+        "12:00",
+        "23:00"
+      ],
+      "fri": [
+        "12:00",
+        "23:00"
+      ],
+      "sat": [
+        "12:00",
+        "23:00"
+      ],
+      "sun": [
+        "12:00",
+        "23:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Good for colleagues or families. Ask about group prices.",
+    "phrase_rw": "Reka dukine",
+    "phrase_en": "Let us play",
+    "image_url": null,
+    "google_maps_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+Bowling+Centre+Kigali+opening+hours+price",
+    "spend_min_rwf": 4000,
+    "spend_max_rwf": 15000,
+    "spend_note": "Price per game varies. Food and drinks are extra.",
+    "spend_verified": false,
+    "indoor": true,
+    "suits": [
+      "solo",
+      "colleagues",
+      "family"
+    ],
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
+  },
+  {
+    "id": "nyarutarama-tennis-club",
+    "name": "Nyarutarama Tennis Club",
+    "category": "entertainment",
+    "tags": [
+      "tennis",
+      "sports",
+      "outdoor"
+    ],
+    "description": "Tennis and sports club popular with residents and visitors. Check guest access.",
+    "neighborhood": "Nyarutarama",
+    "lat": -1.9335,
+    "lng": 30.1005,
+    "visit_min": 60,
+    "visit_max": 120,
+    "price_rwf": 5000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "06:00",
+        "20:00"
+      ],
+      "tue": [
+        "06:00",
+        "20:00"
+      ],
+      "wed": [
+        "06:00",
+        "20:00"
+      ],
+      "thu": [
+        "06:00",
+        "20:00"
+      ],
+      "fri": [
+        "06:00",
+        "20:00"
+      ],
+      "sat": [
+        "06:00",
+        "20:00"
+      ],
+      "sun": [
+        "06:00",
+        "20:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": true,
+    "sensitive_site": false,
+    "tip": "Book a court ahead and bring sports shoes.",
+    "phrase_rw": "Ni angahe?",
+    "phrase_en": "How much is it?",
+    "image_url": null,
+    "google_maps_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Nyarutarama+Tennis+Club+Kigali+opening+hours+price",
+    "spend_min_rwf": 5000,
+    "spend_max_rwf": 20000,
+    "spend_note": "Guest fee or court hire varies. Rackets and drinks may be extra.",
+    "spend_verified": false,
+    "indoor": false,
+    "suits": [
+      "solo",
+      "colleagues",
+      "family"
+    ],
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
+  },
+  {
+    "id": "marriott-pool-day-pass",
+    "name": "Kigali Marriott pool day pass",
+    "category": "entertainment",
+    "tags": [
+      "pool",
+      "relax",
+      "outdoor"
+    ],
+    "description": "Relax by the hotel pool with a drink or lunch. Day passes are sold to non-guests.",
+    "neighborhood": "Kiyovu",
+    "lat": -1.95,
+    "lng": 30.0615,
+    "visit_min": 90,
+    "visit_max": 180,
+    "price_rwf": 20000,
+    "budget_level": "medium",
+    "opening_hours": {
+      "mon": [
+        "07:00",
+        "19:00"
+      ],
+      "tue": [
+        "07:00",
+        "19:00"
+      ],
+      "wed": [
+        "07:00",
+        "19:00"
+      ],
+      "thu": [
+        "07:00",
+        "19:00"
+      ],
+      "fri": [
+        "07:00",
+        "19:00"
+      ],
+      "sat": [
+        "07:00",
+        "19:00"
+      ],
+      "sun": [
+        "07:00",
+        "19:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": true,
+    "sensitive_site": false,
+    "tip": "Ask at reception whether a day pass is available today.",
+    "phrase_rw": "Ni angahe?",
+    "phrase_en": "How much is it?",
+    "image_url": null,
+    "google_maps_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+Marriott+pool+day+pass+Kigali+opening+hours+price",
+    "spend_min_rwf": 20000,
+    "spend_max_rwf": 45000,
+    "spend_note": "Day pass price is a rough estimate. Food and drinks are extra.",
+    "spend_verified": false,
+    "indoor": false,
+    "suits": [
+      "solo",
+      "colleagues",
+      "family"
+    ],
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
+  },
+  {
+    "id": "serena-pool-day-pass",
+    "name": "Kigali Serena pool day pass",
+    "category": "entertainment",
+    "tags": [
+      "pool",
+      "relax",
+      "outdoor"
+    ],
+    "description": "Garden pool at a central hotel. Day passes may be sold to non-guests.",
+    "neighborhood": "Kiyovu",
+    "lat": -1.951,
+    "lng": 30.062,
+    "visit_min": 90,
+    "visit_max": 180,
+    "price_rwf": 20000,
+    "budget_level": "medium",
+    "opening_hours": {
+      "mon": [
+        "07:00",
+        "19:00"
+      ],
+      "tue": [
+        "07:00",
+        "19:00"
+      ],
+      "wed": [
+        "07:00",
+        "19:00"
+      ],
+      "thu": [
+        "07:00",
+        "19:00"
+      ],
+      "fri": [
+        "07:00",
+        "19:00"
+      ],
+      "sat": [
+        "07:00",
+        "19:00"
+      ],
+      "sun": [
+        "07:00",
+        "19:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": true,
+    "sensitive_site": false,
+    "tip": "Bring swimwear and a towel. Call ahead to confirm availability.",
+    "phrase_rw": "Ni angahe?",
+    "phrase_en": "How much is it?",
+    "image_url": null,
+    "google_maps_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+Serena+pool+day+pass+Kigali+opening+hours+price",
+    "spend_min_rwf": 20000,
+    "spend_max_rwf": 45000,
+    "spend_note": "Day pass price is a rough estimate. Food and drinks are extra.",
+    "spend_verified": false,
+    "indoor": false,
+    "suits": [
+      "solo",
+      "colleagues",
+      "family"
+    ],
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
+  },
+  {
+    "id": "radisson-pool-day-pass",
+    "name": "Radisson Blu pool day pass",
+    "category": "entertainment",
+    "tags": [
+      "pool",
+      "relax",
+      "outdoor"
+    ],
+    "description": "Pool and garden next to the Convention Centre, handy for a break between meetings.",
+    "neighborhood": "Kimihurura",
+    "lat": -1.9541,
+    "lng": 30.0925,
+    "visit_min": 90,
+    "visit_max": 180,
+    "price_rwf": 20000,
+    "budget_level": "medium",
+    "opening_hours": {
+      "mon": [
+        "07:00",
+        "19:00"
+      ],
+      "tue": [
+        "07:00",
+        "19:00"
+      ],
+      "wed": [
+        "07:00",
+        "19:00"
+      ],
+      "thu": [
+        "07:00",
+        "19:00"
+      ],
+      "fri": [
+        "07:00",
+        "19:00"
+      ],
+      "sat": [
+        "07:00",
+        "19:00"
+      ],
+      "sun": [
+        "07:00",
+        "19:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": true,
+    "sensitive_site": false,
+    "tip": "Close to the Convention Centre. Confirm day-pass rules at reception.",
+    "phrase_rw": "Ni angahe?",
+    "phrase_en": "How much is it?",
+    "image_url": null,
+    "google_maps_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Radisson+Blu+pool+day+pass+Kigali+opening+hours+price",
+    "spend_min_rwf": 20000,
+    "spend_max_rwf": 45000,
+    "spend_note": "Day pass price is a rough estimate. Food and drinks are extra.",
+    "spend_verified": false,
+    "indoor": false,
+    "suits": [
+      "solo",
+      "colleagues",
+      "family"
+    ],
+    "phone": null,
+    "whatsapp": null,
+    "order_url": null
   }
 ]

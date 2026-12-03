@@ -58,3 +58,29 @@ export function downloadIcs(plan) {
   a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
+
+// One-event calendar file for the events feed.
+export function buildEventIcs(ev, now = new Date()) {
+  const stamp = `${now.getUTCFullYear()}${pad(now.getUTCMonth() + 1)}${pad(now.getUTCDate())}T${pad(now.getUTCHours())}${pad(now.getUTCMinutes())}00Z`;
+  const [h, m] = ev.start_time.split(':').map(Number);
+  const end = ev.end_time ?? `${pad(Math.min(h + 2, 23))}:${pad(m)}`;
+  const lines = [
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Kigali Free Hours//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    'BEGIN:VEVENT', `UID:${ev.id}@kigali-free-hours`, `DTSTAMP:${stamp}`,
+    `DTSTART:${utcStamp(ev.date, ev.start_time)}`, `DTEND:${utcStamp(ev.date, end)}`,
+    `SUMMARY:${esc(ev.title)}`, `LOCATION:${esc(ev.venue)}`, `DESCRIPTION:${esc([ev.description, ev.url].filter(Boolean).join('\n'))}`,
+    'END:VEVENT', 'END:VCALENDAR',
+  ];
+  return lines.map(fold).join('\r\n') + '\r\n';
+}
+
+export function downloadEventIcs(ev) {
+  const blob = new Blob([buildEventIcs(ev)], { type: 'text/calendar;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `${ev.id}.ics`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}

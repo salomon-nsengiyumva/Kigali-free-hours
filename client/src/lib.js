@@ -26,7 +26,7 @@ export function windowError(start, end) {
 }
 
 export function formatRwf(n) {
-  return n === 0 ? 'Free' : `${n.toLocaleString('en-US')} RWF`;
+  return n === 0 ? t.free : `${n.toLocaleString('en-US')} RWF`;
 }
 export function usdHint(n) {
   if (!n) return '';
@@ -38,6 +38,12 @@ export function mapsUrl(stop) {
   return `https://www.google.com/maps/dir/?api=1&destination=${stop.lat},${stop.lng}&travelmode=driving`;
 }
 
+// Google Maps place page (shows photos, reviews, hours). Uses the owner-supplied link when present, else a name search.
+export function placeUrl(stop) {
+  if (stop.google_maps_url) return stop.google_maps_url;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${stop.name} Kigali Rwanda`)}`;
+}
+
 // Category colours (white text on `color` meets 4.5:1) and soft tints for backgrounds.
 export const categoryTheme = {
   culture: { label: 'Culture & history', color: '#0B5E85', soft: '#E6F5FC' },
@@ -46,8 +52,12 @@ export const categoryTheme = {
   market: { label: 'Markets & shopping', color: '#6B3FA0', soft: '#F1EAF8' },
   nature: { label: 'Nature & views', color: '#1E6B3E', soft: '#E6F2EA' },
   nightlife: { label: 'Nightlife', color: '#2B2F5E', soft: '#E8E9F5' },
+  entertainment: { label: 'Entertainment & fun', color: '#A02C5E', soft: '#FBE7EF' },
 };
 export const themeFor = (cat) => categoryTheme[cat] ?? categoryTheme.culture;
+// Category name in the visitor's language (falls back to the English label above).
+import { t } from './strings.js';
+export const categoryLabel = (cat) => t.categories?.[cat] ?? themeFor(cat).label;
 
 export const MAX_BUDGET_RWF = 1_000_000;
 
@@ -61,8 +71,8 @@ export function toRwf(amount, currency) {
 
 export function formatRange(min, max) {
   const f = (n) => n.toLocaleString('en-US');
-  if (!max) return 'Free';
+  if (!max) return t.free;
   if (min === max) return `${f(min)} RWF`;
-  return `${min === 0 ? 'Free' : f(min)} to ${f(max)} RWF`;
+  return `${min === 0 ? t.free : f(min)} ${t.rangeTo} ${f(max)} RWF`;
 }
 export const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (_, k) => vars[k]);
