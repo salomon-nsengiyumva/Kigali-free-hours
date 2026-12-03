@@ -182,6 +182,12 @@ export default {
   voteNoVotes: 'Nobody has voted yet.',
   voteBack: 'Back to the plan',
   reportProblem: 'Report a problem on WhatsApp',
+  tryDemo: 'Try a demo day',
+  installApp: 'Install the app',
+  installIos: 'Add to your home screen: tap Share, then "Add to Home Screen".',
+  shareTitle: 'Share Kigali Free Hours',
+  shareScan: 'Scan with your phone camera to open the app.',
+  shareCopy: 'Copy link',
   rangeTo: 'to',
   footer: 'Kigali Free Hours · Built for the Workpeg × Open Source Kigali tourism hackathon',
 };

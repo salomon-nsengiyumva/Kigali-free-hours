@@ -6,3 +6,10 @@
 body { @apply bg-white text-ink font-sans; }
 .kfh-pin { background: #0B5E85; color: #fff; border: 2px solid #fff; border-radius: 9999px; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.4); }
 .kfh-pin-end { background: #20603D; }
+
+/* Phones: respect the notch and home bar, stop iOS text inflation, no sideways scroll, dynamic viewport height. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { overflow-x: hidden; padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); padding-bottom: env(safe-area-inset-bottom); -webkit-tap-highlight-color: transparent; }
+@supports (min-height: 100dvh) { .min-h-screen { min-height: 100dvh; } }
+input, select, textarea { font-size: 16px; } /* below 16px iPhone zooms the page when a field is focused */
+@media print { body { padding: 0; } }

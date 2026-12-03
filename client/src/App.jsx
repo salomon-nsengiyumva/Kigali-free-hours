@@ -7,6 +7,8 @@ import SavedPlans from './components/SavedPlans.jsx';
 import Events from './components/Events.jsx';
 import Admin from './components/Admin.jsx';
 import Poll from './components/Poll.jsx';
+import Share from './components/Share.jsx';
+import InstallButton from './components/InstallButton.jsx';
 import { createPlan, editPlan, getPlan, getStartPoints, swapStop } from './api.js';
 import { getSaved, savePlan } from './storage.js';
 import { LANGS, detectLang, getLang, setLang, t } from './strings.js';
@@ -164,6 +166,7 @@ function Main() {
       </main>
       <footer className="border-t border-ink/10 py-6 text-center text-sm text-mute">
         {t.footer}
+        <div className="mt-2 print:hidden"><InstallButton /></div>
         {CONTACT && (
           <p className="mt-2">
             <a className="font-bold text-sky-dark underline" href={`https://wa.me/${CONTACT}`} target="_blank" rel="noopener noreferrer">{t.reportProblem}</a>
@@ -178,6 +181,7 @@ function Main() {
 export default function App() {
   const path = location.pathname.replace(/\/+$/, '');
   if (path === '/admin') return <Admin />;
+  if (path === '/share') return <Share />;
   if (/^\/v\/[A-Za-z0-9_-]+$/.test(path)) return <Poll id={path.slice(3)} />;
   return <Main />;
 }

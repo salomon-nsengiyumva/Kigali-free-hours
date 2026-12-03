@@ -85,6 +85,15 @@ export default function PlanForm({ startPoints, onSubmit, busy, error }) {
     if (on && hasAirport) { setEndPoint('airport'); setStartPoint((cur) => (cur === 'kcc' ? 'airport' : cur)); }
   }
 
+  // One tap: a sample day (next weekday, 10:00 to 16:00, 50,000 RWF, culture + art + food) so anyone can see the whole flow.
+  function runDemo() {
+    const d = new Date();
+    do { d.setDate(d.getDate() + 1); } while (d.getDay() === 0 || d.getDay() === 6);
+    const p2 = (n) => String(n).padStart(2, '0');
+    onSubmit({ date: `${d.getFullYear()}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}`, start_time: '10:00', end_time: '16:00', start_point: 'kcc', end_point: 'kcc',
+      budget_rwf: 50000, interests: ['culture', 'art', 'food'], who: 'colleagues', pace: 'balanced', food: 'none', busy: [], people: 3, lang: getLang() });
+  }
+
   function submit(e) {
     e.preventDefault();
     const endTime = layover ? layoverEnd : end;
@@ -248,6 +257,10 @@ export default function PlanForm({ startPoints, onSubmit, busy, error }) {
 
       <button type="submit" disabled={busy} className="flex w-full min-h-[56px] items-center justify-center gap-2 rounded-2xl bg-leaf px-6 py-3 text-lg font-extrabold text-white shadow-lg hover:bg-leaf/90 disabled:opacity-60 focus:outline-none focus-visible:ring-4 focus-visible:ring-leaf/40">
         <Icon name="sparkle" className="h-5 w-5" /> {t.planButton}
+      </button>
+      <button type="button" onClick={runDemo} disabled={busy}
+              className="mt-3 w-full min-h-[48px] rounded-xl border-2 border-sky-dark px-5 font-bold text-sky-dark hover:bg-sun-soft focus:outline-none focus-visible:ring-4 focus-visible:ring-sky/40 disabled:opacity-60">
+        {t.tryDemo}
       </button>
     </form>
   );

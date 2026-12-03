@@ -65,7 +65,7 @@ export default function StopCard({ stop, index, last, request, onSwap, onRemove,
             <span className="inline-flex items-center gap-1.5 font-bold text-sky-dark"><Icon name="route" className="h-4 w-4" /> {t.rideFromPrev}</span>
             <span>{t.moto} ~{formatRwf(stop.ride_moto_rwf)}</span>
             <span>{t.taxi} ~{formatRwf(stop.ride_taxi_rwf)}</span>
-            <a href={YEGO_URL} target="_blank" rel="noopener noreferrer" className="font-bold text-sky-dark underline">{t.orderRide}</a>
+            <a href={YEGO_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center font-bold text-sky-dark underline">{t.orderRide}</a>
           </p>
           <ReserveBar stop={stop} request={request} />
           <div className="flex flex-wrap gap-2">

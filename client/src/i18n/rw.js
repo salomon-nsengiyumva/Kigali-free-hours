@@ -183,6 +183,12 @@ export default {
   voteNoVotes: 'Nta muntu uratora.',
   voteBack: 'Subira kuri gahunda',
   reportProblem: 'Menyesha ikibazo kuri WhatsApp',
+  tryDemo: 'Gerageza urugero',
+  installApp: 'Shyiraho porogaramu',
+  installIos: 'Yongere ku ecran y\'itangiriro: kanda Share, hanyuma "Add to Home Screen".',
+  shareTitle: 'Sangiza Kigali Free Hours',
+  shareScan: 'Skana n\'ikamera ya telefone kugira ngo ufungure porogaramu.',
+  shareCopy: 'Kopiya link',
   rangeTo: 'kugeza',
   footer: 'Kigali Free Hours · Byakorewe ihuriro ry\'ubukerarugendo rya Workpeg × Open Source Kigali',
 };

@@ -12,4 +12,4 @@ Open http://localhost:5173 (the app) and http://localhost:5173/admin (owner page
 `npm test` runs all tests. To reload places from `server/data/places.json` into a fresh database, stop the server and delete `server/kfh.db`.
 
 ## Going public
-See [LAUNCH.md](LAUNCH.md), [DEPLOY-RENDER.md](DEPLOY-RENDER.md) and [VERIFY-PLACES.md](VERIFY-PLACES.md).
+See [LAUNCH.md](LAUNCH.md), [DEPLOY-RENDER.md](DEPLOY-RENDER.md) and [VERIFY-PLACES.md](VERIFY-PLACES.md) and [PITCH.md](PITCH.md).
