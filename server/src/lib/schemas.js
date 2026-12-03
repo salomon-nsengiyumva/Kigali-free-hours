@@ -22,3 +22,31 @@ export const aiPlan = z.object({
   summary: z.string(),
   stops: z.array(z.object({ place_id: z.string(), visit_minutes: z.number().int(), reason: z.string() })),
 });
+
+const hours = z.tuple([time, time]).nullable();
+export const placeSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  name: z.string().min(1),
+  category: z.enum(['culture', 'art', 'food', 'market', 'nature', 'nightlife']),
+  tags: z.array(z.string()),
+  description: z.string().max(200),
+  neighborhood: z.string(),
+  lat: z.number().min(-2.1).max(-1.8),
+  lng: z.number().min(29.9).max(30.3),
+  visit_min: z.number().int().min(15),
+  visit_max: z.number().int(),
+  price_rwf: z.number().int().min(0),
+  budget_level: z.enum(['free', 'low', 'medium', 'high']),
+  opening_hours: z.object({ mon: hours, tue: hours, wed: hours, thu: hours, fri: hours, sat: hours, sun: hours }),
+  closed_note: z.string(),
+  booking_needed: z.boolean(),
+  sensitive_site: z.boolean(),
+  tip: z.string(),
+  phrase_rw: z.string(),
+  phrase_en: z.string(),
+  image_url: z.string().nullable(),
+  verified_at: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
+  active: z.boolean(),
+  source_hint: z.string().optional(),
+}).refine((p) => p.visit_max >= p.visit_min, { message: 'visit_max < visit_min' })
+  .refine((p) => !p.active || p.verified_at, { message: 'active places must have verified_at' });

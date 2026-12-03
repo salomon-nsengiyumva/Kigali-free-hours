@@ -1,1 +1,1714 @@
-[]
+[
+  {
+    "id": "kigali-genocide-memorial",
+    "name": "Kigali Genocide Memorial",
+    "category": "culture",
+    "tags": [
+      "memorial",
+      "history"
+    ],
+    "description": "National memorial and museum honouring the victims of the 1994 Genocide against the Tutsi, with gardens and burial grounds.",
+    "neighborhood": "Gisozi",
+    "lat": -1.9308,
+    "lng": 30.0605,
+    "visit_min": 60,
+    "visit_max": 120,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "08:00",
+        "17:00"
+      ],
+      "tue": [
+        "08:00",
+        "17:00"
+      ],
+      "wed": [
+        "08:00",
+        "17:00"
+      ],
+      "thu": [
+        "08:00",
+        "17:00"
+      ],
+      "fri": [
+        "08:00",
+        "17:00"
+      ],
+      "sat": [
+        "08:00",
+        "17:00"
+      ],
+      "sun": [
+        "08:00",
+        "17:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": true,
+    "tip": "Dress modestly and speak quietly. Photography is not allowed inside the exhibition.",
+    "phrase_rw": "Murakoze",
+    "phrase_en": "Thank you",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+Genocide+Memorial+Kigali+opening+hours"
+  },
+  {
+    "id": "campaign-against-genocide-museum",
+    "name": "Campaign Against Genocide Museum",
+    "category": "culture",
+    "tags": [
+      "memorial",
+      "history"
+    ],
+    "description": "Museum inside the Parliament building telling the story of the RPF campaign that ended the genocide.",
+    "neighborhood": "Kimihurura",
+    "lat": -1.9529,
+    "lng": 30.089,
+    "visit_min": 45,
+    "visit_max": 75,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "08:00",
+        "17:00"
+      ],
+      "tue": [
+        "08:00",
+        "17:00"
+      ],
+      "wed": [
+        "08:00",
+        "17:00"
+      ],
+      "thu": [
+        "08:00",
+        "17:00"
+      ],
+      "fri": [
+        "08:00",
+        "17:00"
+      ],
+      "sat": null,
+      "sun": null
+    },
+    "closed_note": "Check security rules at the entrance.",
+    "booking_needed": false,
+    "sensitive_site": true,
+    "tip": "Bring your passport or ID for the security check.",
+    "phrase_rw": "Muraho",
+    "phrase_en": "Hello",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Campaign+Against+Genocide+Museum+Kigali+opening+hours"
+  },
+  {
+    "id": "presidential-palace-museum",
+    "name": "Presidential Palace Museum",
+    "category": "culture",
+    "tags": [
+      "history",
+      "guided-tour"
+    ],
+    "description": "Former home of President Habyarimana, now a museum. Includes the wreckage of the 1994 plane.",
+    "neighborhood": "Rebero",
+    "lat": -1.9795,
+    "lng": 30.116,
+    "visit_min": 60,
+    "visit_max": 90,
+    "price_rwf": 10000,
+    "budget_level": "medium",
+    "opening_hours": {
+      "mon": null,
+      "tue": [
+        "08:00",
+        "17:00"
+      ],
+      "wed": [
+        "08:00",
+        "17:00"
+      ],
+      "thu": [
+        "08:00",
+        "17:00"
+      ],
+      "fri": [
+        "08:00",
+        "17:00"
+      ],
+      "sat": [
+        "08:00",
+        "17:00"
+      ],
+      "sun": [
+        "08:00",
+        "17:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": true,
+    "sensitive_site": false,
+    "tip": "Book ahead; entry is by guided tour.",
+    "phrase_rw": "Ni angahe?",
+    "phrase_en": "How much is it?",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Presidential+Palace+Museum+Kigali+opening+hours"
+  },
+  {
+    "id": "kandt-house-museum",
+    "name": "Kandt House Museum of Natural History",
+    "category": "culture",
+    "tags": [
+      "history",
+      "museum"
+    ],
+    "description": "Rwanda's first colonial-era house, now a small museum of natural history and local snakes.",
+    "neighborhood": "Kiyovu",
+    "lat": -1.9565,
+    "lng": 30.0577,
+    "visit_min": 45,
+    "visit_max": 75,
+    "price_rwf": 8000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "08:00",
+        "17:00"
+      ],
+      "tue": [
+        "08:00",
+        "17:00"
+      ],
+      "wed": [
+        "08:00",
+        "17:00"
+      ],
+      "thu": [
+        "08:00",
+        "17:00"
+      ],
+      "fri": [
+        "08:00",
+        "17:00"
+      ],
+      "sat": [
+        "08:00",
+        "17:00"
+      ],
+      "sun": [
+        "08:00",
+        "17:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Quiet at midday, so it works well as a short stop.",
+    "phrase_rw": "Murakoze",
+    "phrase_en": "Thank you",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kandt+House+Museum+of+Natural+History+Kigali+opening+hours"
+  },
+  {
+    "id": "nyamirambo-womens-center",
+    "name": "Nyamirambo Women's Center walking tour",
+    "category": "culture",
+    "tags": [
+      "local-life",
+      "walking-tour",
+      "women-led"
+    ],
+    "description": "Women-run walking tour through Nyamirambo with tailors, a hair salon and a local lunch. Supports local women.",
+    "neighborhood": "Nyamirambo",
+    "lat": -1.978,
+    "lng": 30.046,
+    "visit_min": 90,
+    "visit_max": 150,
+    "price_rwf": 25000,
+    "budget_level": "medium",
+    "opening_hours": {
+      "mon": [
+        "09:00",
+        "17:00"
+      ],
+      "tue": [
+        "09:00",
+        "17:00"
+      ],
+      "wed": [
+        "09:00",
+        "17:00"
+      ],
+      "thu": [
+        "09:00",
+        "17:00"
+      ],
+      "fri": [
+        "09:00",
+        "17:00"
+      ],
+      "sat": [
+        "09:00",
+        "17:00"
+      ],
+      "sun": [
+        "09:00",
+        "17:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": true,
+    "sensitive_site": false,
+    "tip": "Book at least a day before.",
+    "phrase_rw": "Muraho",
+    "phrase_en": "Hello",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Nyamirambo+Women%27s+Center+walking+tour+Kigali+opening+hours"
+  },
+  {
+    "id": "kigali-public-library",
+    "name": "Kigali Public Library",
+    "category": "culture",
+    "tags": [
+      "reading",
+      "architecture"
+    ],
+    "description": "Modern library with a quiet garden and a good view over Kacyiru. A calm break between sessions.",
+    "neighborhood": "Kacyiru",
+    "lat": -1.948,
+    "lng": 30.089,
+    "visit_min": 30,
+    "visit_max": 60,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "08:00",
+        "18:00"
+      ],
+      "tue": [
+        "08:00",
+        "18:00"
+      ],
+      "wed": [
+        "08:00",
+        "18:00"
+      ],
+      "thu": [
+        "08:00",
+        "18:00"
+      ],
+      "fri": [
+        "08:00",
+        "18:00"
+      ],
+      "sat": [
+        "08:00",
+        "18:00"
+      ],
+      "sun": [
+        "08:00",
+        "18:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Ask staff before taking photos inside.",
+    "phrase_rw": "Murakoze",
+    "phrase_en": "Thank you",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+Public+Library+Kigali+opening+hours"
+  },
+  {
+    "id": "hotel-des-mille-collines",
+    "name": "Hotel des Mille Collines",
+    "category": "culture",
+    "tags": [
+      "history",
+      "film"
+    ],
+    "description": "The hotel behind the film Hotel Rwanda, with a pool terrace and a drink or snack overlooking the city.",
+    "neighborhood": "Kiyovu",
+    "lat": -1.951,
+    "lng": 30.06,
+    "visit_min": 45,
+    "visit_max": 90,
+    "price_rwf": 6000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "07:00",
+        "22:00"
+      ],
+      "tue": [
+        "07:00",
+        "22:00"
+      ],
+      "wed": [
+        "07:00",
+        "22:00"
+      ],
+      "thu": [
+        "07:00",
+        "22:00"
+      ],
+      "fri": [
+        "07:00",
+        "22:00"
+      ],
+      "sat": [
+        "07:00",
+        "22:00"
+      ],
+      "sun": [
+        "07:00",
+        "22:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Good for a slow drink and the story of the hotel.",
+    "phrase_rw": "Muraho",
+    "phrase_en": "Hello",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Hotel+des+Mille+Collines+Kigali+opening+hours"
+  },
+  {
+    "id": "gaddafi-mosque",
+    "name": "Kigali Central Mosque (Gaddafi Mosque)",
+    "category": "culture",
+    "tags": [
+      "architecture",
+      "religion",
+      "local-life"
+    ],
+    "description": "Large landmark mosque in the middle of Nyamirambo, visited as part of a neighbourhood walk.",
+    "neighborhood": "Nyamirambo",
+    "lat": -1.9784,
+    "lng": 30.0447,
+    "visit_min": 30,
+    "visit_max": 45,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "09:00",
+        "16:00"
+      ],
+      "tue": [
+        "09:00",
+        "16:00"
+      ],
+      "wed": [
+        "09:00",
+        "16:00"
+      ],
+      "thu": [
+        "09:00",
+        "16:00"
+      ],
+      "fri": [
+        "09:00",
+        "16:00"
+      ],
+      "sat": [
+        "09:00",
+        "16:00"
+      ],
+      "sun": [
+        "09:00",
+        "16:00"
+      ]
+    },
+    "closed_note": "Not open to visitors during prayer times.",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Dress modestly. Ask before entering outside prayer times.",
+    "phrase_rw": "Muraho",
+    "phrase_en": "Hello",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+Central+Mosque+%28Gaddafi+Mosque%29+Kigali+opening+hours"
+  },
+  {
+    "id": "inema-arts-center",
+    "name": "Inema Arts Center",
+    "category": "art",
+    "tags": [
+      "gallery",
+      "studio",
+      "crafts"
+    ],
+    "description": "Gallery and studio of contemporary Rwandan painters, with pieces for sale and a small shop.",
+    "neighborhood": "Kacyiru",
+    "lat": -1.937,
+    "lng": 30.081,
+    "visit_min": 45,
+    "visit_max": 90,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "09:00",
+        "18:00"
+      ],
+      "tue": [
+        "09:00",
+        "18:00"
+      ],
+      "wed": [
+        "09:00",
+        "18:00"
+      ],
+      "thu": [
+        "09:00",
+        "18:00"
+      ],
+      "fri": [
+        "09:00",
+        "18:00"
+      ],
+      "sat": [
+        "09:00",
+        "18:00"
+      ],
+      "sun": [
+        "09:00",
+        "18:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Ask the artists about the imigongo technique.",
+    "phrase_rw": "Ni angahe?",
+    "phrase_en": "How much is it?",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Inema+Arts+Center+Kigali+opening+hours"
+  },
+  {
+    "id": "niyo-art-gallery",
+    "name": "Niyo Arts Center",
+    "category": "art",
+    "tags": [
+      "gallery",
+      "studio"
+    ],
+    "description": "Artist collective with studios and a gallery of paintings, sculpture and mixed media by Rwandan artists.",
+    "neighborhood": "Kimihurura",
+    "lat": -1.949,
+    "lng": 30.087,
+    "visit_min": 45,
+    "visit_max": 90,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "09:00",
+        "18:00"
+      ],
+      "tue": [
+        "09:00",
+        "18:00"
+      ],
+      "wed": [
+        "09:00",
+        "18:00"
+      ],
+      "thu": [
+        "09:00",
+        "18:00"
+      ],
+      "fri": [
+        "09:00",
+        "18:00"
+      ],
+      "sat": [
+        "09:00",
+        "18:00"
+      ],
+      "sun": [
+        "09:00",
+        "18:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "You can often meet artists working in the studio.",
+    "phrase_rw": "Murakoze",
+    "phrase_en": "Thank you",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Niyo+Arts+Center+Kigali+opening+hours"
+  },
+  {
+    "id": "ivuka-arts-kigali",
+    "name": "Ivuka Arts Kigali",
+    "category": "art",
+    "tags": [
+      "gallery",
+      "studio",
+      "painters"
+    ],
+    "description": "Artist collective with a gallery and studio. A good place to buy a painting direct from the artist.",
+    "neighborhood": "Kimihurura",
+    "lat": -1.9505,
+    "lng": 30.0885,
+    "visit_min": 45,
+    "visit_max": 75,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "09:00",
+        "17:00"
+      ],
+      "tue": [
+        "09:00",
+        "17:00"
+      ],
+      "wed": [
+        "09:00",
+        "17:00"
+      ],
+      "thu": [
+        "09:00",
+        "17:00"
+      ],
+      "fri": [
+        "09:00",
+        "17:00"
+      ],
+      "sat": [
+        "09:00",
+        "17:00"
+      ],
+      "sun": [
+        "09:00",
+        "17:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Cash in small notes is easiest.",
+    "phrase_rw": "Ni angahe?",
+    "phrase_en": "How much is it?",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Ivuka+Arts+Kigali+Kigali+opening+hours"
+  },
+  {
+    "id": "rwanda-art-museum",
+    "name": "Rwanda Art Museum",
+    "category": "art",
+    "tags": [
+      "museum",
+      "history",
+      "airport-near"
+    ],
+    "description": "Museum in the former presidential palace near the airport, showing contemporary Rwandan art and traditional crafts.",
+    "neighborhood": "Kanombe",
+    "lat": -1.9648,
+    "lng": 30.1366,
+    "visit_min": 45,
+    "visit_max": 75,
+    "price_rwf": 5000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "08:00",
+        "17:00"
+      ],
+      "tue": [
+        "08:00",
+        "17:00"
+      ],
+      "wed": [
+        "08:00",
+        "17:00"
+      ],
+      "thu": [
+        "08:00",
+        "17:00"
+      ],
+      "fri": [
+        "08:00",
+        "17:00"
+      ],
+      "sat": [
+        "08:00",
+        "17:00"
+      ],
+      "sun": [
+        "08:00",
+        "17:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Close to the airport, so a good last stop before a flight.",
+    "phrase_rw": "Murakoze",
+    "phrase_en": "Thank you",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Rwanda+Art+Museum+Kigali+opening+hours"
+  },
+  {
+    "id": "kimironko-market",
+    "name": "Kimironko Market",
+    "category": "market",
+    "tags": [
+      "crafts",
+      "fabrics",
+      "local-life"
+    ],
+    "description": "Kigali's busiest market for fabrics, crafts, fruit and vegetables.",
+    "neighborhood": "Kimironko",
+    "lat": -1.949,
+    "lng": 30.126,
+    "visit_min": 45,
+    "visit_max": 90,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "07:00",
+        "18:00"
+      ],
+      "tue": [
+        "07:00",
+        "18:00"
+      ],
+      "wed": [
+        "07:00",
+        "18:00"
+      ],
+      "thu": [
+        "07:00",
+        "18:00"
+      ],
+      "fri": [
+        "07:00",
+        "18:00"
+      ],
+      "sat": [
+        "07:00",
+        "18:00"
+      ],
+      "sun": [
+        "07:00",
+        "18:00"
+      ]
+    },
+    "closed_note": "May be closed on Umuganda mornings (last Saturday of the month).",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Bargain politely; carry cash and small notes.",
+    "phrase_rw": "Ni angahe?",
+    "phrase_en": "How much is it?",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kimironko+Market+Kigali+opening+hours"
+  },
+  {
+    "id": "caplaki-craft-village",
+    "name": "Caplaki Craft Village",
+    "category": "market",
+    "tags": [
+      "crafts",
+      "souvenirs",
+      "imigongo"
+    ],
+    "description": "Cluster of craft stalls selling baskets, imigongo art, carvings and jewellery.",
+    "neighborhood": "Nyarugenge",
+    "lat": -1.9468,
+    "lng": 30.0647,
+    "visit_min": 30,
+    "visit_max": 75,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "08:00",
+        "18:00"
+      ],
+      "tue": [
+        "08:00",
+        "18:00"
+      ],
+      "wed": [
+        "08:00",
+        "18:00"
+      ],
+      "thu": [
+        "08:00",
+        "18:00"
+      ],
+      "fri": [
+        "08:00",
+        "18:00"
+      ],
+      "sat": [
+        "08:00",
+        "18:00"
+      ],
+      "sun": [
+        "08:00",
+        "18:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Prices are negotiable. Start at about half.",
+    "phrase_rw": "Ni angahe?",
+    "phrase_en": "How much is it?",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Caplaki+Craft+Village+Kigali+opening+hours"
+  },
+  {
+    "id": "kigali-city-market",
+    "name": "Kigali City Market",
+    "category": "market",
+    "tags": [
+      "local-life",
+      "food"
+    ],
+    "description": "Central indoor market for fresh produce, spices and household goods.",
+    "neighborhood": "Nyarugenge",
+    "lat": -1.949,
+    "lng": 30.062,
+    "visit_min": 30,
+    "visit_max": 60,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "07:00",
+        "18:00"
+      ],
+      "tue": [
+        "07:00",
+        "18:00"
+      ],
+      "wed": [
+        "07:00",
+        "18:00"
+      ],
+      "thu": [
+        "07:00",
+        "18:00"
+      ],
+      "fri": [
+        "07:00",
+        "18:00"
+      ],
+      "sat": [
+        "07:00",
+        "18:00"
+      ],
+      "sun": [
+        "07:00",
+        "18:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Keep your phone in a front pocket in crowds.",
+    "phrase_rw": "Ni angahe?",
+    "phrase_en": "How much is it?",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+City+Market+Kigali+opening+hours"
+  },
+  {
+    "id": "kigali-heights",
+    "name": "Kigali Heights",
+    "category": "market",
+    "tags": [
+      "shopping",
+      "cafes"
+    ],
+    "description": "Modern shopping centre next to KCC with shops, cafes, a bookshop and a cinema.",
+    "neighborhood": "Kimihurura",
+    "lat": -1.9515,
+    "lng": 30.0925,
+    "visit_min": 30,
+    "visit_max": 90,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "08:00",
+        "21:00"
+      ],
+      "tue": [
+        "08:00",
+        "21:00"
+      ],
+      "wed": [
+        "08:00",
+        "21:00"
+      ],
+      "thu": [
+        "08:00",
+        "21:00"
+      ],
+      "fri": [
+        "08:00",
+        "21:00"
+      ],
+      "sat": [
+        "08:00",
+        "21:00"
+      ],
+      "sun": [
+        "08:00",
+        "21:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Easy walk from the Convention Centre for a quick browse.",
+    "phrase_rw": "Murakoze",
+    "phrase_en": "Thank you",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+Heights+Kigali+opening+hours"
+  },
+  {
+    "id": "kigali-city-tower",
+    "name": "Kigali City Tower",
+    "category": "market",
+    "tags": [
+      "shopping"
+    ],
+    "description": "Downtown shopping complex with local and international shops.",
+    "neighborhood": "Nyarugenge",
+    "lat": -1.946,
+    "lng": 30.061,
+    "visit_min": 30,
+    "visit_max": 75,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "08:00",
+        "20:00"
+      ],
+      "tue": [
+        "08:00",
+        "20:00"
+      ],
+      "wed": [
+        "08:00",
+        "20:00"
+      ],
+      "thu": [
+        "08:00",
+        "20:00"
+      ],
+      "fri": [
+        "08:00",
+        "20:00"
+      ],
+      "sat": [
+        "08:00",
+        "20:00"
+      ],
+      "sun": [
+        "08:00",
+        "20:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Handy if you need a charger or a gift.",
+    "phrase_rw": "Murakoze",
+    "phrase_en": "Thank you",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+City+Tower+Kigali+opening+hours"
+  },
+  {
+    "id": "nyandungu-eco-park",
+    "name": "Nyandungu Urban Wetland Eco-Park",
+    "category": "nature",
+    "tags": [
+      "wetland",
+      "birds",
+      "walking"
+    ],
+    "description": "Restored urban wetland with walkways, bird life and a tea garden. A green escape from the city.",
+    "neighborhood": "Kimironko",
+    "lat": -1.9585,
+    "lng": 30.148,
+    "visit_min": 60,
+    "visit_max": 120,
+    "price_rwf": 2000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "07:00",
+        "17:00"
+      ],
+      "tue": [
+        "07:00",
+        "17:00"
+      ],
+      "wed": [
+        "07:00",
+        "17:00"
+      ],
+      "thu": [
+        "07:00",
+        "17:00"
+      ],
+      "fri": [
+        "07:00",
+        "17:00"
+      ],
+      "sat": [
+        "07:00",
+        "17:00"
+      ],
+      "sun": [
+        "07:00",
+        "17:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Wear walking shoes and bring water.",
+    "phrase_rw": "Mwampa amazi",
+    "phrase_en": "Water, please",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Nyandungu+Urban+Wetland+Eco-Park+Kigali+opening+hours"
+  },
+  {
+    "id": "mount-kigali",
+    "name": "Mount Kigali viewpoint",
+    "category": "nature",
+    "tags": [
+      "views",
+      "hiking"
+    ],
+    "description": "Hill with a wide view over the city. Best in the late afternoon.",
+    "neighborhood": "Nyarugenge",
+    "lat": -1.998,
+    "lng": 30.04,
+    "visit_min": 60,
+    "visit_max": 120,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "06:00",
+        "18:00"
+      ],
+      "tue": [
+        "06:00",
+        "18:00"
+      ],
+      "wed": [
+        "06:00",
+        "18:00"
+      ],
+      "thu": [
+        "06:00",
+        "18:00"
+      ],
+      "fri": [
+        "06:00",
+        "18:00"
+      ],
+      "sat": [
+        "06:00",
+        "18:00"
+      ],
+      "sun": [
+        "06:00",
+        "18:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Take a moto up. Daylight only.",
+    "phrase_rw": "Muraho",
+    "phrase_en": "Hello",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Mount+Kigali+viewpoint+Kigali+opening+hours"
+  },
+  {
+    "id": "mount-jali",
+    "name": "Mount Jali viewpoint",
+    "category": "nature",
+    "tags": [
+      "views",
+      "hiking"
+    ],
+    "description": "Viewpoint on the northern edge of Kigali with a panorama over the hills.",
+    "neighborhood": "Gasabo",
+    "lat": -1.904,
+    "lng": 30.1,
+    "visit_min": 60,
+    "visit_max": 120,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "06:00",
+        "18:00"
+      ],
+      "tue": [
+        "06:00",
+        "18:00"
+      ],
+      "wed": [
+        "06:00",
+        "18:00"
+      ],
+      "thu": [
+        "06:00",
+        "18:00"
+      ],
+      "fri": [
+        "06:00",
+        "18:00"
+      ],
+      "sat": [
+        "06:00",
+        "18:00"
+      ],
+      "sun": [
+        "06:00",
+        "18:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Go in daylight and agree the moto fare first.",
+    "phrase_rw": "Muraho",
+    "phrase_en": "Hello",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Mount+Jali+viewpoint+Kigali+opening+hours"
+  },
+  {
+    "id": "umusambi-village",
+    "name": "Umusambi Village",
+    "category": "nature",
+    "tags": [
+      "birds",
+      "cranes",
+      "wetland"
+    ],
+    "description": "Wetland sanctuary for crowned cranes, with a guided walk.",
+    "neighborhood": "Gasabo",
+    "lat": -1.94,
+    "lng": 30.15,
+    "visit_min": 60,
+    "visit_max": 90,
+    "price_rwf": 10000,
+    "budget_level": "medium",
+    "opening_hours": {
+      "mon": [
+        "08:00",
+        "17:00"
+      ],
+      "tue": [
+        "08:00",
+        "17:00"
+      ],
+      "wed": [
+        "08:00",
+        "17:00"
+      ],
+      "thu": [
+        "08:00",
+        "17:00"
+      ],
+      "fri": [
+        "08:00",
+        "17:00"
+      ],
+      "sat": [
+        "08:00",
+        "17:00"
+      ],
+      "sun": [
+        "08:00",
+        "17:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": true,
+    "sensitive_site": false,
+    "tip": "Book ahead if possible.",
+    "phrase_rw": "Muraho",
+    "phrase_en": "Hello",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Umusambi+Village+Kigali+opening+hours"
+  },
+  {
+    "id": "rebero-hill",
+    "name": "Rebero Hill viewpoint",
+    "category": "nature",
+    "tags": [
+      "views"
+    ],
+    "description": "Quiet hill view over the east of Kigali and towards the airport.",
+    "neighborhood": "Rebero",
+    "lat": -1.985,
+    "lng": 30.11,
+    "visit_min": 30,
+    "visit_max": 60,
+    "price_rwf": 0,
+    "budget_level": "free",
+    "opening_hours": {
+      "mon": [
+        "06:00",
+        "18:00"
+      ],
+      "tue": [
+        "06:00",
+        "18:00"
+      ],
+      "wed": [
+        "06:00",
+        "18:00"
+      ],
+      "thu": [
+        "06:00",
+        "18:00"
+      ],
+      "fri": [
+        "06:00",
+        "18:00"
+      ],
+      "sat": [
+        "06:00",
+        "18:00"
+      ],
+      "sun": [
+        "06:00",
+        "18:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Combine with the Presidential Palace Museum.",
+    "phrase_rw": "Muraho",
+    "phrase_en": "Hello",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Rebero+Hill+viewpoint+Kigali+opening+hours"
+  },
+  {
+    "id": "question-coffee-gishushu",
+    "name": "Question Coffee Cafe",
+    "category": "food",
+    "tags": [
+      "coffee",
+      "women-led",
+      "cafe"
+    ],
+    "description": "Specialty coffee cafe run with women coffee growers. Close to the convention centre.",
+    "neighborhood": "Gishushu",
+    "lat": -1.956,
+    "lng": 30.099,
+    "visit_min": 30,
+    "visit_max": 60,
+    "price_rwf": 5000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "07:00",
+        "20:00"
+      ],
+      "tue": [
+        "07:00",
+        "20:00"
+      ],
+      "wed": [
+        "07:00",
+        "20:00"
+      ],
+      "thu": [
+        "07:00",
+        "20:00"
+      ],
+      "fri": [
+        "07:00",
+        "20:00"
+      ],
+      "sat": [
+        "07:00",
+        "20:00"
+      ],
+      "sun": [
+        "07:00",
+        "20:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Try a Rwandan single-origin coffee.",
+    "phrase_rw": "Biraryoshye",
+    "phrase_en": "It is delicious",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Question+Coffee+Cafe+Kigali+opening+hours"
+  },
+  {
+    "id": "heaven-restaurant",
+    "name": "Heaven Restaurant",
+    "category": "food",
+    "tags": [
+      "restaurant",
+      "garden",
+      "local"
+    ],
+    "description": "Popular restaurant and boutique hotel with a garden terrace, serving local and international dishes.",
+    "neighborhood": "Kiyovu",
+    "lat": -1.949,
+    "lng": 30.064,
+    "visit_min": 60,
+    "visit_max": 90,
+    "price_rwf": 25000,
+    "budget_level": "medium",
+    "opening_hours": {
+      "mon": [
+        "08:00",
+        "22:00"
+      ],
+      "tue": [
+        "08:00",
+        "22:00"
+      ],
+      "wed": [
+        "08:00",
+        "22:00"
+      ],
+      "thu": [
+        "08:00",
+        "22:00"
+      ],
+      "fri": [
+        "08:00",
+        "22:00"
+      ],
+      "sat": [
+        "08:00",
+        "22:00"
+      ],
+      "sun": [
+        "08:00",
+        "22:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Reserve for dinner.",
+    "phrase_rw": "Biraryoshye",
+    "phrase_en": "It is delicious",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Heaven+Restaurant+Kigali+opening+hours"
+  },
+  {
+    "id": "bourbon-coffee-kcc",
+    "name": "Bourbon Coffee at KCC",
+    "category": "food",
+    "tags": [
+      "coffee",
+      "cafe"
+    ],
+    "description": "Rwandan coffee chain next to the Convention Centre. Reliable for a quick drink and snack.",
+    "neighborhood": "Kimihurura",
+    "lat": -1.9536,
+    "lng": 30.0925,
+    "visit_min": 30,
+    "visit_max": 45,
+    "price_rwf": 4000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "07:00",
+        "21:00"
+      ],
+      "tue": [
+        "07:00",
+        "21:00"
+      ],
+      "wed": [
+        "07:00",
+        "21:00"
+      ],
+      "thu": [
+        "07:00",
+        "21:00"
+      ],
+      "fri": [
+        "07:00",
+        "21:00"
+      ],
+      "sat": [
+        "07:00",
+        "21:00"
+      ],
+      "sun": [
+        "07:00",
+        "21:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Good for 30 minutes before returning to sessions.",
+    "phrase_rw": "Murakoze",
+    "phrase_en": "Thank you",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Bourbon+Coffee+at+KCC+Kigali+opening+hours"
+  },
+  {
+    "id": "biryogo-food-street",
+    "name": "Biryogo Car Free Food Street",
+    "category": "food",
+    "tags": [
+      "street-food",
+      "local-life"
+    ],
+    "description": "Pedestrian street of local grills and snacks in Nyamirambo.",
+    "neighborhood": "Nyamirambo",
+    "lat": -1.982,
+    "lng": 30.054,
+    "visit_min": 45,
+    "visit_max": 90,
+    "price_rwf": 6000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "11:00",
+        "22:00"
+      ],
+      "tue": [
+        "11:00",
+        "22:00"
+      ],
+      "wed": [
+        "11:00",
+        "22:00"
+      ],
+      "thu": [
+        "11:00",
+        "22:00"
+      ],
+      "fri": [
+        "11:00",
+        "22:00"
+      ],
+      "sat": [
+        "11:00",
+        "22:00"
+      ],
+      "sun": [
+        "11:00",
+        "22:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Order brochettes and a cold drink. Go in a group at night.",
+    "phrase_rw": "Biraryoshye",
+    "phrase_en": "It is delicious",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Biryogo+Car+Free+Food+Street+Kigali+opening+hours"
+  },
+  {
+    "id": "repub-lounge",
+    "name": "Repub Lounge",
+    "category": "nightlife",
+    "tags": [
+      "bar",
+      "lounge"
+    ],
+    "description": "Bar and lounge in Kiyovu with outdoor seating and a mixed menu.",
+    "neighborhood": "Kiyovu",
+    "lat": -1.948,
+    "lng": 30.066,
+    "visit_min": 60,
+    "visit_max": 180,
+    "price_rwf": 15000,
+    "budget_level": "medium",
+    "opening_hours": {
+      "mon": [
+        "17:00",
+        "23:59"
+      ],
+      "tue": [
+        "17:00",
+        "23:59"
+      ],
+      "wed": [
+        "17:00",
+        "23:59"
+      ],
+      "thu": [
+        "17:00",
+        "23:59"
+      ],
+      "fri": [
+        "17:00",
+        "23:59"
+      ],
+      "sat": [
+        "17:00",
+        "23:59"
+      ],
+      "sun": [
+        "17:00",
+        "23:59"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Order a local Primus or Mützig beer.",
+    "phrase_rw": "Murabeho",
+    "phrase_en": "Goodbye",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Repub+Lounge+Kigali+opening+hours"
+  },
+  {
+    "id": "chez-lando",
+    "name": "Chez Lando",
+    "category": "nightlife",
+    "tags": [
+      "restaurant",
+      "bar",
+      "music"
+    ],
+    "description": "Well-known Remera venue with African food and evening music.",
+    "neighborhood": "Remera",
+    "lat": -1.957,
+    "lng": 30.109,
+    "visit_min": 60,
+    "visit_max": 180,
+    "price_rwf": 18000,
+    "budget_level": "medium",
+    "opening_hours": {
+      "mon": [
+        "17:00",
+        "23:59"
+      ],
+      "tue": [
+        "17:00",
+        "23:59"
+      ],
+      "wed": [
+        "17:00",
+        "23:59"
+      ],
+      "thu": [
+        "17:00",
+        "23:59"
+      ],
+      "fri": [
+        "17:00",
+        "23:59"
+      ],
+      "sat": [
+        "17:00",
+        "23:59"
+      ],
+      "sun": [
+        "17:00",
+        "23:59"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Check opening times before you go.",
+    "phrase_rw": "Murakoze",
+    "phrase_en": "Thank you",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Chez+Lando+Kigali+opening+hours"
+  },
+  {
+    "id": "serena-hotel-lounge",
+    "name": "Kigali Serena Hotel Lounge",
+    "category": "nightlife",
+    "tags": [
+      "lounge",
+      "hotel"
+    ],
+    "description": "Hotel lounge in a quiet setting for an after-work drink.",
+    "neighborhood": "Kiyovu",
+    "lat": -1.951,
+    "lng": 30.062,
+    "visit_min": 45,
+    "visit_max": 120,
+    "price_rwf": 20000,
+    "budget_level": "medium",
+    "opening_hours": {
+      "mon": [
+        "16:00",
+        "23:00"
+      ],
+      "tue": [
+        "16:00",
+        "23:00"
+      ],
+      "wed": [
+        "16:00",
+        "23:00"
+      ],
+      "thu": [
+        "16:00",
+        "23:00"
+      ],
+      "fri": [
+        "16:00",
+        "23:00"
+      ],
+      "sat": [
+        "16:00",
+        "23:00"
+      ],
+      "sun": [
+        "16:00",
+        "23:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Smart-casual dress.",
+    "phrase_rw": "Murabeho",
+    "phrase_en": "Goodbye",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+Serena+Hotel+Lounge+Kigali+opening+hours"
+  },
+  {
+    "id": "car-free-zone-evening",
+    "name": "Kigali Car-Free Zone (evening)",
+    "category": "nightlife",
+    "tags": [
+      "pedestrian",
+      "city-centre",
+      "street-food"
+    ],
+    "description": "Pedestrian street in the city centre with cafes, street art and an evening crowd.",
+    "neighborhood": "Nyarugenge",
+    "lat": -1.95,
+    "lng": 30.06,
+    "visit_min": 45,
+    "visit_max": 90,
+    "price_rwf": 5000,
+    "budget_level": "low",
+    "opening_hours": {
+      "mon": [
+        "17:00",
+        "23:00"
+      ],
+      "tue": [
+        "17:00",
+        "23:00"
+      ],
+      "wed": [
+        "17:00",
+        "23:00"
+      ],
+      "thu": [
+        "17:00",
+        "23:00"
+      ],
+      "fri": [
+        "17:00",
+        "23:00"
+      ],
+      "sat": [
+        "17:00",
+        "23:00"
+      ],
+      "sun": [
+        "17:00",
+        "23:00"
+      ]
+    },
+    "closed_note": "",
+    "booking_needed": false,
+    "sensitive_site": false,
+    "tip": "Cash in small notes is useful.",
+    "phrase_rw": "Muraho",
+    "phrase_en": "Hello",
+    "image_url": null,
+    "verified_at": null,
+    "active": false,
+    "source_hint": "https://www.google.com/search?q=Kigali+Car-Free+Zone+%28evening%29+Kigali+opening+hours"
+  }
+]
